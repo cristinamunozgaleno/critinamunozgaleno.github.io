@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cristina Muñoz | Startup Scale Architect</title>
+  <meta name="description" content="Arquitectura organizacional y sistema operativo para startups en crecimiento. Claridad, estructura y cultura escalable." />
+  <style>
+    :root{
+      --bg:#ffffff;
+      --text:#0b0f19;
+      --muted:#475569;
+      --line:#e2e8f0;
+      --card:#f8fafc;
+      --accent:#111827;
+      --radius:18px;
+      --shadow: 0 10px 30px rgba(2,6,23,.08);
+      --max: 1040px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      color:var(--text);
+      background:var(--bg);
+      line-height:1.35;
+    }
+    a{color:inherit}
+    .wrap{max-width:var(--max); margin:0 auto; padding:28px 18px}
+    .nav{
+      display:flex; align-items:center; justify-content:space-between;
+      gap:14px; padding:10px 0 22px;
+    }
+    .brand{font-weight:700; letter-spacing:-.02em}
+    .pill{
+      display:inline-flex; align-items:center; gap:8px;
+      padding:10px 14px; border:1px solid var(--line);
+      border-radius:999px; text-decoration:none;
+      color:var(--text); background:#fff;
+    }
+    .pill:hover{box-shadow:0 8px 20px rgba(2,6,23,.08)}
+    .hero{
+      border:1px solid var(--line);
+      border-radius:var(--radius);
+      padding:34px 22px;
+      box-shadow:var(--shadow);
+      background:linear-gradient(180deg,#fff, #fbfdff);
+    }
+    h1{font-size:clamp(30px, 4vw, 48px); margin:0 0 10px; letter-spacing:-.03em}
+    .sub{font-size:clamp(16px, 1.5vw, 18px); color:var(--muted); max-width:70ch}
+    .ctaRow{display:flex; flex-wrap:wrap; gap:10px; margin-top:18px}
+    .btn{
+      display:inline-flex; justify-content:center; align-items:center;
+      padding:12px 16px; border-radius:12px; border:1px solid var(--accent);
+      text-decoration:none; font-weight:600;
+    }
+    .btn.primary{background:var(--accent); color:#fff}
+    .btn.ghost{background:#fff; color:var(--accent); border-color:var(--line)}
+    .btn.ghost:hover{border-color:var(--accent)}
+    .grid{
+      display:grid; gap:16px; margin-top:18px;
+      grid-template-columns: 1fr;
+    }
+    @media (min-width: 860px){
+      .grid{grid-template-columns: 1fr 1fr}
+    }
+    .section{padding:32px 0}
+    .kicker{font-weight:700; letter-spacing:.08em; text-transform:uppercase; font-size:12px; color:var(--muted)}
+    h2{margin:10px 0 10px; font-size:24px; letter-spacing:-.02em}
+    .card{
+      border:1px solid var(--line);
+      border-radius:var(--radius);
+      padding:18px 16px;
+      background:var(--card);
+    }
+    .bullets{margin:10px 0 0; padding-left:18px; color:var(--muted)}
+    .bullets li{margin:6px 0}
+    .three{
+      display:grid; gap:14px;
+      grid-template-columns:1fr;
+    }
+    @media (min-width: 980px){
+      .three{grid-template-columns:1fr 1fr 1fr}
+    }
+    .tag{
+      display:inline-block;
+      font-size:12px; color:var(--muted);
+      border:1px solid var(--line);
+      padding:6px 10px; border-radius:999px;
+      background:#fff;
+    }
+    .packageTitle{display:flex; align-items:center; justify-content:space-between; gap:10px}
+    .packageTitle h3{margin:0; font-size:18px; letter-spacing:-.02em}
+    .muted{color:var(--muted)}
+    .divider{height:1px; background:var(--line); margin:26px 0}
+    .footer{padding:22px 0 10px; color:var(--muted); font-size:13px}
+    .embed{
+      border:1px solid var(--line);
+      border-radius:var(--radius);
+      overflow:hidden;
+      background:#fff;
+    }
+    .note{font-size:13px; color:var(--muted)}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="nav">
+      <div class="brand">Cristina Muñoz</div>
+      <a class="pill" href="#agenda">Agendar diagnóstico</a>
+    </div>
+
+    <div class="hero">
+      <div class="kicker">Startup Scale Architect</div>
+      <h1>Escala tu startup sin romper tu cultura.</h1>
+      <p class="sub">
+        Diseño arquitectura organizacional y sistema operativo para startups en crecimiento.
+        Instalo claridad en roles, prioridades y ejecución para que el founder deje de operar en modo incendio.
+      </p>
+      <div class="ctaRow">
+        <a class="btn primary" href="#agenda">Agenda una llamada (20 min)</a>
+        <a class="btn ghost" href="#paquetes">Ver paquetes</a>
+      </div>
+      <p class="note" style="margin-top:12px;">
+        Integro principios de EOS cuando aporta valor. Mapas sí; dogmas no.
+      </p>
+    </div>
+
+    <div class="section" id="problema">
+      <div class="kicker">La realidad</div>
+      <h2>El problema no es talento. Es diseño organizacional.</h2>
+      <div class="grid">
+        <div class="card">
+          <div class="muted">Cuando una startup crece sin estructura clara:</div>
+          <ul class="bullets">
+            <li>Todo depende del founder</li>
+            <li>Las decisiones se vuelven lentas</li>
+            <li>Los roles se superponen</li>
+            <li>La cultura se vuelve ambigua</li>
+            <li>El talento bueno se frustra</li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="muted">Yo instalo claridad en 3 capas:</div>
+          <ul class="bullets">
+            <li><b>Claridad estratégica</b>: qué importa ahora y qué viene después</li>
+            <li><b>Sistema operativo</b>: accountability, prioridades, métricas y ritmo de ejecución</li>
+            <li><b>Diseño humano</b>: liderazgo, decisiones de talento y cultura operable</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="section" id="paquetes">
+      <div class="kicker">Oferta</div>
+      <h2>Paquetes (claros, acotados, orientados a decisiones)</h2>
+
+      <div class="three">
+        <div class="card">
+          <div class="packageTitle">
+            <h3>Founder Clarity Sprint</h3>
+            <span class="tag">3–4 semanas</span>
+          </div>
+          <p class="muted" style="margin:10px 0 0;">
+            Para startups early que necesitan foco inmediato y decisiones estructurales claras.
+          </p>
+          <ul class="bullets">
+            <li>Mapa de roles críticos</li>
+            <li>Accountability básico</li>
+            <li>Prioridades 90 días (Rocks si aplica)</li>
+            <li>Hiring roadmap mínimo viable</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="packageTitle">
+            <h3>Scale-Ready Operating System</h3>
+            <span class="tag">8–10 semanas</span>
+          </div>
+          <p class="muted" style="margin:10px 0 0;">
+            Para startups con tracción que necesitan instalar disciplina antes de crecer fuerte o levantar capital.
+          </p>
+          <ul class="bullets">
+            <li>Accountability Chart completo</li>
+            <li>Scorecard + métricas clave</li>
+            <li>Rocks trimestrales + ritmo de ejecución</li>
+            <li>Cultura operable + liderazgo</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="packageTitle">
+            <h3>Strategic Growth Partner</h3>
+            <span class="tag">Mensual</span>
+          </div>
+          <p class="muted" style="margin:10px 0 0;">
+            Acompañamiento al CEO para sostener claridad, sistema y cultura mientras la empresa escala.
+          </p>
+          <ul class="bullets">
+            <li>Coaching CEO + decisiones críticas</li>
+            <li>Right People, Right Seats</li>
+            <li>Facilitación trimestral</li>
+            <li>Ajuste del sistema en tiempo real</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="section" id="resultado">
+      <div class="kicker">Outcome</div>
+      <h2>Resultado</h2>
+      <div class="card">
+        <ul class="bullets">
+          <li>Claridad de quién decide qué</li>
+          <li>Prioridades trimestrales bien definidas</li>
+          <li>Métricas que realmente importan</li>
+          <li>Ritmo de ejecución disciplinado</li>
+          <li>Cultura explícita que no depende del heroísmo del founder</li>
+        </ul>
+        <div class="divider"></div>
+        <div class="muted"><b>Escalar por diseño</b>, no por fuerza bruta.</div>
+      </div>
+    </div>
+
+    <div class="section" id="agenda">
+      <div class="kicker">Diagnóstico</div>
+      <h2>Agenda una llamada (20 min)</h2>
+      <p class="muted" style="max-width:70ch;">
+        Si estás creciendo más rápido que tu estructura, conversemos.
+        Sales con claridad inmediata, incluso si no trabajamos juntos.
+      </p>
+
+      <div class="embed" style="margin-top:14px;">
+        <iframe
+          src="TU_LINK_CALENDLY"
+          style="width:100%; height:720px; border:0;"
+          title="Agenda diagnóstico">
+        </iframe>
+      </div>
+
+      <p class="note" style="margin-top:10px;">
+        Tip: agrega 3 preguntas de filtro en tu agenda (etapa, tamaño del equipo, dolor #1). Te sube la calidad de las llamadas.
+      </p>
+    </div>
+
+    <div class="footer">
+      © <span id="y"></span> Cristina Muñoz · Startup Scale Architect
+    </div>
+  </div>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
